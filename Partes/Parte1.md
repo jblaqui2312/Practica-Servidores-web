@@ -7,6 +7,7 @@ Actualizamos los repositorios e instalamos el paquete `apache2`:
 ```bash
 sudo apt update && sudo apt install apache2 -y
 ```
+![Captura]()
 
 ## 2. Configuración de Resolución Local (`/etc/hosts`)
 Asociamos los dominios solicitados a la IP local en el archivo de configuración del sistema:
@@ -21,6 +22,7 @@ Creamos las estructuras de directorios para cada sitio web:
 sudo mkdir -p /var/www/centro
 sudo mkdir -p /var/www/departamentos
 ```
+![Captura]()
 
 ## 4. Configuración de los Virtual Hosts
 Creamos los archivos de configuración en `/etc/apache2/sites-available/`:
@@ -50,6 +52,7 @@ Creamos los archivos de configuración en `/etc/apache2/sites-available/`:
     </Directory>
 </VirtualHost>
 ```
+![Captura]()
 
 ## 5. Activación de Sitios y Comprobación
 Habilitamos los Virtual Hosts y reiniciamos el servicio:
