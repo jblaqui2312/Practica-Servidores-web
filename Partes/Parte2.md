@@ -7,7 +7,7 @@ Instalamos PHP junto con los módulos de integración con Apache y MySQL:
 ```bash
 sudo apt install php libapache2-mod-php php-mysql php-cli php-common php-mbstring php-xml php-curl -y
 ```
-![Captura de la versión de PHP]()
+![Captura de la versión de PHP](https://github.com/user-attachments/assets/61a4e968-1dee-479d-b894-723052f7b2f0)
 
 ## 2. Instalación y Configuración de MariaDB
 Instalamos el servidor de bases de datos y lo configuramos para que arranque automáticamente:
@@ -16,7 +16,11 @@ sudo apt install mariadb-server mariadb-client -y
 sudo systemctl start mariadb
 sudo systemctl enable mariadb
 ```
-![Captura]()
+![Captura](<img width="1182" height="278" alt="image" src="https://github.com/user-attachments/assets/5212eabc-1cf4-4463-b0d3-7dace7ff501c" />
+)
+![Captura](<img width="930" height="108" alt="image" src="https://github.com/user-attachments/assets/1676b035-e17c-4cf4-a9a4-0c00379616fd" />
+)
+
 
 Creamos la base de datos dedicada a WordPress y un usuario con privilegios exclusivos:
 ```sql
