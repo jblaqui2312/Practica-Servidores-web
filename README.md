@@ -1,6 +1,6 @@
 # Práctica de Servidores Web - Módulo SRI
 
-**Autor/es:** [Tu Nombre o Nombres]  
+**Autor/es:** Jose Maria Blanco Quintana 
 **Módulo:** Servicios de Red e Internet (SRI)  
 **Curso académico:** 2026/2027  
 **Fecha límite de entrega:** 11 de diciembre de 2026  
@@ -10,8 +10,7 @@
 ## 📋 Introducción y Objetivos
 Esta práctica tiene como objetivo la implantación, configuración y despliegue de un entorno de servidores web completo para un instituto. Entre los requisitos del proyecto se incluye el uso de un servidor Apache con múltiples dominios virtuales, despliegue de CMS (WordPress), ejecución de aplicaciones Python mediante WSGI con autenticación, monitorización con AWStats y la instalación de un segundo servidor web (Nginx) con soporte PHP y phpMyAdmin.
 
-> ![Esquema general del entorno](./img/esquema_red.png)
-*(Nota: Sustituye la ruta anterior por tu propia imagen de esquema o portada si la tienes)*
+![Esquema general del entorno](https://github.com/user-attachments/assets/1a83ed9c-435d-4943-868b-8f6c1cae57ba)
 
 ---
 
