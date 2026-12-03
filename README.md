@@ -17,7 +17,7 @@ Esta práctica tiene como objetivo la implantación, configuración y despliegue
 ## 🗂️ Índice de Documentación por Partes
 El desarrollo completo de la práctica se encuentra dividido en los siguientes apartados:
 
-*   **[Parte 1: Instalación de Apache y Virtual Hosts](./Partes/Parte1.md)** *(Configuración inicial, archivo hosts, dominios `centro.intranet` y `departamentos.centro.intranet`)*
-*   **[Parte 2: Módulos PHP, MySQL y WordPress](./Partes/Parte2.md)** *(Próximamente)*
+*   **[Parte 1: Instalación de Apache y Virtual Hosts](./Partes/Parte1.md)** 
+*   **[Parte 2: Módulos PHP, MySQL y WordPress](./Partes/Parte2.md)** 
 *   **[Parte 3: Aplicación Python WSGI y Autenticación](./Partes/Parte3.md)** *(Próximamente)*
 *   **[Parte 4: AWStats y Segundo Servidor Nginx con phpMyAdmin](./Partes/Parte4.md)** *(Próximamente)*
