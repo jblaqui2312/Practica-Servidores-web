@@ -16,10 +16,8 @@ sudo apt install mariadb-server mariadb-client -y
 sudo systemctl start mariadb
 sudo systemctl enable mariadb
 ```
-![Captura](<img width="1182" height="278" alt="image" src="https://github.com/user-attachments/assets/5212eabc-1cf4-4463-b0d3-7dace7ff501c" />
-)
-![Captura](<img width="930" height="108" alt="image" src="https://github.com/user-attachments/assets/1676b035-e17c-4cf4-a9a4-0c00379616fd" />
-)
+![Captura](https://github.com/user-attachments/assets/5212eabc-1cf4-4463-b0d3-7dace7ff501c)
+![Captura](https://github.com/user-attachments/assets/1676b035-e17c-4cf4-a9a4-0c00379616fd)
 
 
 Creamos la base de datos dedicada a WordPress y un usuario con privilegios exclusivos:
@@ -28,8 +26,9 @@ CREATE DATABASE wordpress_db;
 CREATE USER 'wordpress_user'@'localhost' IDENTIFIED BY 'tu_contraseña';
 GRANT ALL PRIVILEGES ON wordpress_db.* TO 'wordpress_user'@'localhost';
 FLUSH PRIVILEGES;
+EXIT;
 ```
-![Captura de la creación de la base de datos en MySQL]()
+![Captura de la creación de la base de datos en MySQL](https://github.com/user-attachments/assets/56151652-1ebc-414b-8e3a-a4b2695fba8f)
 
 ## 3. Despliegue de WordPress
 Descargamos el paquete oficial de WordPress, lo descomprimimos y lo movemos al directorio raíz del Virtual Host (`/var/www/centro`):
@@ -39,15 +38,14 @@ wget https://wordpress.org/latest.tar.gz
 tar -xzvf latest.tar.gz
 sudo cp -r wordpress/* /var/www/centro/
 ```
-![Captura]()
 
 Asignamos los permisos correctos al usuario del servidor web (`www-data`):
 ```bash
 sudo chown -R www-data:www-data /var/www/centro
 sudo chmod -R 755 /var/www/centro
 ```
-![Captura]()
-
+![Captura](https://github.com/user-attachments/assets/383671a6-cf00-4e28-b0a0-e307eb14c697)
+![Captura](https://github.com/user-attachments/assets/9dbe2ded-c57d-41be-a1a3-be8efe639ccc)
 ## 4. Configuración de Conexión (`wp-config.php`)
 Copiamos el archivo de configuración de ejemplo y establecemos los parámetros de conexión con MariaDB:
 ```php
@@ -56,4 +54,4 @@ define( 'DB_USER', 'wordpress_user' );
 define( 'DB_PASSWORD', 'tu_contraseña' );
 define( 'DB_HOST', 'localhost' );
 ```
-![Captura del asistente de instalación web de WordPress en centro.intranet]()
+![Captura del asistente de instalación web de WordPress en centro.intranet](https://github.com/user-attachments/assets/e7122e16-84d4-4e65-906c-6a6f1a7d89ef)
