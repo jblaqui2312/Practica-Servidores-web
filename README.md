@@ -19,5 +19,5 @@ El desarrollo completo de la práctica se encuentra dividido en los siguientes a
 
 *   **[Parte 1: Instalación de Apache y Virtual Hosts](./Partes/Parte1.md)** 
 *   **[Parte 2: Módulos PHP, MySQL y WordPress](./Partes/Parte2.md)** 
-*   **[Parte 3: Aplicación Python WSGI y Autenticación](./Partes/Parte3.md)** *(Próximamente)*
+*   **[Parte 3: Aplicación Python WSGI y Autenticación](./Partes/Parte3.md)**
 *   **[Parte 4: AWStats y Segundo Servidor Nginx con phpMyAdmin](./Partes/Parte4.md)** *(Próximamente)*
